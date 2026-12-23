@@ -41,3 +41,4 @@ En encodant les concepts de bas niveau sans artifice, Hexasm offre une transpare
 - **Y** : 1
 - **Z** : 2
 
+hexasm est appelé à devenir un standar informatique ...
