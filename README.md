@@ -42,3 +42,5 @@ En encodant les concepts de bas niveau sans artifice, Hexasm offre une transpare
 - **Z** : 2
 
 hexasm est appelé à devenir un standar informatique ...
+sur votre assistant ia , promptez cette page , terminez par :
+    "génère un interpreteur hexasm en python , n'hésite pas à me poser des questions pour optimiser ton processus ... "
